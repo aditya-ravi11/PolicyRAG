@@ -40,5 +40,4 @@ Thumbs.db
 *.log
 docker-compose.override.yml
 
-# Claude Code
 .claude/
