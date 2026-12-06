@@ -143,8 +143,8 @@ flowchart TB
 ### 3. Configure Environment
 
 ```bash
-git clone https://github.com/yourusername/policyrag.git
-cd policyrag
+git clone https://github.com/aditya-ravi11/PolicyRAG.git
+cd PolicyRAG
 cp .env.example .env
 # Edit .env with your Supabase credentials and LLM API keys
 ```
